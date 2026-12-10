@@ -1061,6 +1061,8 @@ def apply_defaults(tree, values, vendor=False, wireless_defaults=None, wireless=
             ("package/honk/files/honk.config", ("enabled",)),
         ):
             path = tree / relative
+            if not path.is_file():
+                continue
             content = path.read_text()
             for option in options:
                 pattern = r"(?m)^([ \t]*option[ \t]+" + option + r"[ \t]+)(?:'[^'\n]*'|\"[^\"\n]*\"|\S+)[ \t]*$"
