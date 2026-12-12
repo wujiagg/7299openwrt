@@ -67,3 +67,12 @@ repository = "https://github.com/189160/luci-app-honk.git"
 branch = "main"
 profiles = ["s20p-mt76", "jdcloud-re-cs-06", "s20p-mtk", "x86-64", "7dr7299-mt76",]
 mode = "honk"
+
+
+# Clashoo 双内核代理插件
+[clashoo]
+repository = "https://github.com/kenzok8/openwrt-clashoo.git"
+branch = "main"
+profiles = ["7dr7299-mtk"]
+mode = "nested"
+directories = ["clashoo", "luci-app-clashoo"]
