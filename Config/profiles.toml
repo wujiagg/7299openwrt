@@ -92,9 +92,9 @@ patches = [
 path = "target/linux/mediatek/filogic_a73/config-6.6"
 
 [profiles.7dr7299-mtk.kernel_config.options]
-BPF_SYSCALL = "y"
-BPF_JIT = "y"
-NET_SCH_BPF = "y"
+BPF_SYSCALL = "n"
+BPF_JIT = "n"
+NET_SCH_BPF = "n"
 
 # 小米 BE6500
 [profiles.xiaomi-be6500]
