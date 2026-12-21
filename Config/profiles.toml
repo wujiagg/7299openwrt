@@ -81,6 +81,7 @@ baseline_ignore = ["kmod-mt7992-firmware", "kmod-crypto-hw-safexcel", "trusted-f
 # 上游默认 wpad 与闭源 MTK 无线栈冲突，由厂商无线组件接管。
 remove = ["wpad-openssl","luci-app-adguardhome-tk","luci-app-passwall","luci-i18n-passwall-zh-cn", "daed", "dae", "luci-app-daede","luci-app-daede_daed", "luci-app-honk", "honk","easytier","luci-app-easytier"]
 features = ["zh-cn","autocore-arm","maofan","ccache","ui","upnp","tunnel-7299"]
+add = ["luci-app-homeproxy","sing-box"]
 # replace = ["luci-app-passwall", "luci-i18n-passwall-zh-cn"]
 patches = [
   "Scripts/Patches/padavan-7dr7299-fix-ext-hnat-context.patch",
