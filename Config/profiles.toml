@@ -79,9 +79,9 @@ config = "Config/devices/TPLINK-7DR7299-MTK.config"
 # 上游 target 保留的默认项无配方或不属于该平台；闭源驱动固件由 kmod-mt7992 / mt_hwifi 提供。
 baseline_ignore = ["kmod-mt7992-firmware", "kmod-crypto-hw-safexcel", "trusted-firmware-a-mt7988-ram-comb"]
 # 上游默认 wpad 与闭源 MTK 无线栈冲突，由厂商无线组件接管。
-remove = ["wpad-openssl"]
+remove = ["wpad-openssl","luci-app-adguardhome-tk","luci-app-passwall","luci-i18n-passwall-zh-cn", "daed", "dae", "luci-app-daede","luci-app-daede_daed", "luci-app-honk", "honk","easytier","luci-app-easytier"]
 features = ["zh-cn", "autocore-arm", "maofan", "ccache", "ui", "upnp", "proxy", "bpf", "tunnel"]
-replace = ["luci-app-passwall", "luci-i18n-passwall-zh-cn"]
+# replace = ["luci-app-passwall", "luci-i18n-passwall-zh-cn"]
 patches = [
   "Scripts/Patches/padavan-7dr7299-fix-ext-hnat-context.patch",
   "Scripts/Patches/padavan-7dr7299-fix-ext-hnat-9998-context.patch",
