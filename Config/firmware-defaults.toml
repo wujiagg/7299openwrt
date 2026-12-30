@@ -4,10 +4,10 @@
 lan_ip = "192.168.8.1"
 
 # 无线名称
-wifi_ssid = "ImmortalWrt"
+wifi_ssid = "VIP"
 
 # 无线密码
-wifi_password = "12345678"
+wifi_password = "123456789"
 
 # 无线加密
 wifi_encryption = "psk2"
